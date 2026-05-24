@@ -1,0 +1,63 @@
+@codingTask_HostAddress = http://localhost:5175
+
+GET {{codingTask_HostAddress}}/api/truck/
+Accept: application/json
+
+###
+
+POST {{codingTask_HostAddress}}/api/truck/
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": "truck5",
+  "name": "kenworth5",
+  "description": "This is a new Kenworth truck."
+}
+
+###
+
+GET {{codingTask_HostAddress}}/api/truck/truck5
+Accept: application/json
+
+###
+
+GET {{codingTask_HostAddress}}/api/truck/name=ken/status,desc
+Accept: application/json
+
+###
+
+PUT {{codingTask_HostAddress}}/api/truck/truck5
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": "truck5",
+  "name": "kenworth 5",
+  "description": "This is a new Kenworth truck."
+}
+
+###
+
+PUT {{codingTask_HostAddress}}/api/truck/truck5/status/next
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImNvbGRydW5UZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjb2xkcnVuLmNvbSIsIm5iZiI6MTc3OTY0NTM3MSwiZXhwIjoxNzgyMjM3MzcxLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUxNzUvIiwiYXVkIjoiaHR0cDovL2xvY2FsaG9zdDo1MTc1LyJ9.DCHc4OGEGMdfnpC4tY68fyy3UBsKeQMZFEQVwZZ0Vfk
+
+###
+
+PUT {{codingTask_HostAddress}}/api/truck/truck5/status/ToJob
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImNvbGRydW5UZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjb2xkcnVuLmNvbSIsIm5iZiI6MTc3OTY0NTM3MSwiZXhwIjoxNzgyMjM3MzcxLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUxNzUvIiwiYXVkIjoiaHR0cDovL2xvY2FsaG9zdDo1MTc1LyJ9.DCHc4OGEGMdfnpC4tY68fyy3UBsKeQMZFEQVwZZ0Vfk
+
+###
+
+DELETE {{codingTask_HostAddress}}/api/truck/truck5
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImNvbGRydW5UZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjb2xkcnVuLmNvbSIsIm5iZiI6MTc3OTY0NTM3MSwiZXhwIjoxNzgyMjM3MzcxLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUxNzUvIiwiYXVkIjoiaHR0cDovL2xvY2FsaG9zdDo1MTc1LyJ9.DCHc4OGEGMdfnpC4tY68fyy3UBsKeQMZFEQVwZZ0Vfk
+
+###
+
+GET {{codingTask_HostAddress}}/api/jwt/token
+Accept: application/json
+
+###

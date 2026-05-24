@@ -1,0 +1,7 @@
+codingTask/bin
+codingTask/obj
+
+*.log
+
+codingTask-Tests/bin
+codingTask-Tests/obj
